@@ -1,0 +1,3 @@
+- FPGA exact model: Spartan-3E XC3S500E-FG320-4 (It's only a year younger than me, how cool is that?)
+- Development environment: Xilinx ISE 14.7 in a Oracle VM running some old Linux distro
+- Clock frequency: 50 MHz
